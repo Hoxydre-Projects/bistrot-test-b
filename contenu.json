@@ -152,7 +152,7 @@
      "type": "entete",
      "titre": "Notre histoire",
      "texte": "Chez Augustine, le premier chapitre se passe dans le 14e arrondissement de Paris.",
-     "photo": "salle-tables-bistrot"
+     "photo": null
     },
     {
      "type": "chapitres",
@@ -417,7 +417,7 @@
  "pieces": {},
  "pages": {
   "carte.html": "dce15ad9763873af",
-  "notre-histoire.html": "79e1cedb85b6c1d2",
+  "notre-histoire.html": "e479e484f214b705",
   "index.html": "36d1800b02097804",
   "infos-reservation.html": "d59c5e2542cd033e"
  }

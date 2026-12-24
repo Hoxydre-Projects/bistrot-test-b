@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "plan": {
+  "name": "bistrot-test-b",
+  "design": "Le visiteur entre dans un bistrot parisien vivant par une composition en arche, comme une porte ouverte sur la salle. La page donne d'abord le goût du lieu, puis accompagne vers la carte ou la réservation sans recopier les informations. Le ton est chaleureux, simple et ancré dans le 14e, avec une seule image forte par étape.",
+  "pages": [
+   {
+    "file": "index.html",
+    "title": "Accueil",
+    "purpose": "Faire ressentir l'atmosphère de Chez Augustine avec une entrée visuelle en arche, un aperçu du quartier et des accès clairs vers la carte et la réservation."
+   },
+   {
+    "file": "carte.html",
+    "title": "La carte",
+    "purpose": "Présenter les plats et les boissons dans une page éditoriale lisible, organisée comme le déroulé d'un repas."
+   },
+   {
+    "file": "notre-histoire.html",
+    "title": "Notre histoire",
+    "purpose": "Raconter l'origine et l'esprit du bistrot par chapitres courts, avec les gestes et les matières du métier."
+   },
+   {
+    "file": "infos-reservation.html",
+    "title": "Infos et réservation",
+    "purpose": "Réunir les informations pratiques disponibles et permettre au visiteur d'effectuer une demande de réservation."
+   }
+  ],
+  "backend": "contact-form",
+  "direction": "editorial",
+  "accent": "",
+  "audience": "Les habitants du 14e, les personnes qui cherchent un bistrot parisien de quartier et les visiteurs qui veulent choisir une adresse avant de venir décident de réserver. Ils cherchent d'abord l'ambiance du lieu, la carte et un moyen simple de réserver. Ils peuvent hésiter s'ils ne trouvent pas rapidement les informations pratiques ou si le restaurant semble trop impersonnel. L'offre à mettre en avant est l'expérience d'un repas chez Augustine, avec la carte et la réservation accessibles en un geste.",
+  "palette": {},
+  "signature": "arche",
+  "experience": "Le visiteur arrive comme s'il poussait la porte du bistrot : il découvre d'abord la salle, ses matières et son atmosphère, puis suit le fil du repas jusqu'à la carte et à la réservation. Cette sensation de passage revient sur les autres pages en ouvrant chaque contenu comme une nouvelle pièce du lieu.",
+  "identite": {
+   "nom": "Chez Augustine",
+   "nom_court": "Chez Augustine",
+   "maquette": true
+  }
+ },
+ "blocs": {
+  "carte.html": {
+   "file": "carte.html",
+   "titre": "La carte — Chez Augustine, Paris 14e",
+   "description": "Parcourez une carte de bistrot parisien, des entrées aux desserts, avec les boissons à part. Les propositions de cette maquette restent à confirmer.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "La carte",
+     "texte": "Carte d’exemple pour la maquette. Les plats, les boissons et les tarifs restent à confirmer par Chez Augustine.",
+     "biblio": [
+      "grainient"
+     ]
+    },
+    {
+     "type": "lignes",
+     "ancre": "entrees",
+     "titre": "Pour commencer",
+     "texte": "Exemples d’entrées",
+     "elements": [
+      {
+       "titre": "Poireaux vinaigrette",
+       "texte": "Moutarde à l’ancienne, œuf dur et persil."
+      },
+      {
+       "titre": "Terrine de campagne",
+       "texte": "Cornichons et pain grillé."
+      },
+      {
+       "titre": "Œufs mayonnaise",
+       "texte": "Mayonnaise à la moutarde de Dijon et ciboulette."
+      }
+     ]
+    },
+    {
+     "type": "lignes",
+     "ancre": "plats",
+     "titre": "Les plats",
+     "texte": "Exemples de plats de bistrot",
+     "effet": "fluide",
+     "elements": [
+      {
+       "titre": "Bavette à l’échalote",
+       "texte": "Jus de cuisson et pommes de terre sautées."
+      },
+      {
+       "titre": "Lieu jaune rôti",
+       "texte": "Fondue de poireaux et beurre citronné."
+      },
+      {
+       "titre": "Blanquette de veau",
+       "texte": "Carottes, champignons et riz pilaf."
+      },
+      {
+       "titre": "Lentilles aux légumes rôtis",
+       "texte": "Œuf mollet, échalotes et vinaigrette aux herbes."
+      }
+     ]
+    },
+    {
+     "type": "lignes",
+     "ancre": "desserts",
+     "titre": "Pour finir",
+     "texte": "Exemples de desserts",
+     "elements": [
+      {
+       "titre": "Crème caramel",
+       "texte": "Caramel blond et vanille."
+      },
+      {
+       "titre": "Mousse au chocolat",
+       "texte": "Chocolat noir et pointe de fleur de sel."
+      },
+      {
+       "titre": "Tarte aux pommes",
+       "texte": "Pâte fine et crème fraîche."
+      }
+     ]
+    },
+    {
+     "type": "lignes",
+     "ancre": "boissons",
+     "titre": "À boire",
+     "texte": "Exemples de boissons",
+     "elements": [
+      {
+       "titre": "Les vins",
+       "texte": "Rouge, blanc ou rosé, au verre ou à la bouteille."
+      },
+      {
+       "titre": "Sans alcool",
+       "texte": "Jus de pomme, limonade et eaux minérales."
+      },
+      {
+       "titre": "Après le repas",
+       "texte": "Café, thé ou infusion."
+      }
+     ]
+    },
+    {
+     "type": "appel",
+     "titre": "Une question sur un plat ?",
+     "texte": "Avant de réserver, demandez au bistrot de confirmer les plats disponibles et leurs ingrédients.",
+     "action": {
+      "texte": "Contacter le bistrot",
+      "lien": "infos-reservation.html"
+     }
+    }
+   ]
+  },
+  "notre-histoire.html": {
+   "file": "notre-histoire.html",
+   "titre": "Notre histoire — Chez Augustine, Paris 14e",
+   "description": "Entrez dans l’univers de Chez Augustine, petit bistrot du 14e à Paris, à travers les gestes de la salle et les habitudes du repas de quartier.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "Notre histoire",
+     "texte": "Chez Augustine, le premier chapitre se passe dans le 14e arrondissement de Paris.",
+     "photo": "comptoir-de-bistrot"
+    },
+    {
+     "type": "chapitres",
+     "elements": [
+      {
+       "ancre": "quartier",
+       "titre": "Une table de quartier",
+       "texte": "Il y a les restaurants pour lesquels on traverse Paris. Et puis il y a ceux auxquels on pense en rentrant chez soi.\nChez Augustine est un petit bistrot du 14e. C’est à cette échelle, celle du quartier, que l’on aime raconter notre histoire.",
+       "photo": "salle-du-bistrot"
+      },
+      {
+       "ancre": "couvert",
+       "titre": "Avant la première assiette",
+       "texte": "Poser un verre. Déplier la serviette. Rapprocher une chaise pour faire de la place.\nCes gestes ordinaires donnent le ton d’un repas de bistrot. Ils disent déjà quelque chose de la façon dont on reçoit.",
+       "photo": "table-dressee"
+      }
+     ]
+    },
+    {
+     "type": "manifeste",
+     "titre": "Chez Augustine",
+     "texte": "Un petit bistrot parisien dans le 14e.",
+     "biblio": [
+      "fold-text"
+     ]
+    },
+    {
+     "type": "appel",
+     "titre": "Et dans l’assiette ?",
+     "texte": "La suite se lit à table, de la première entrée au choix du dessert.",
+     "action": {
+      "texte": "Lire la carte",
+      "lien": "carte.html"
+     }
+    }
+   ]
+  },
+  "index.html": {
+   "file": "index.html",
+   "titre": "Chez Augustine — Bistrot parisien dans le 14e",
+   "description": "Découvrez Chez Augustine, un petit bistrot parisien dans le 14e arrondissement. Parcourez la carte et préparez votre réservation.",
+   "sections": [
+    {
+     "type": "ouverture",
+     "forme": "ouvre",
+     "titre": "Chez Augustine, bistrot du 14e",
+     "texte": "Poussez la porte de notre petit bistrot parisien et choisissez ce qui vous ferait plaisir à table.",
+     "actions": [
+      {
+       "texte": "Voir la carte",
+       "lien": "carte.html"
+      },
+      {
+       "texte": "Réserver une table",
+       "lien": "infos-reservation.html"
+      }
+     ],
+     "photos": [
+      {
+       "photo": "salle-du-bistrot",
+       "nom": "L’esprit bistrot",
+       "lien": "carte.html"
+      }
+     ]
+    },
+    {
+     "type": "cartes",
+     "titre": "Par quoi commencer ?",
+     "texte": "Certains choisissent leur plat avant de sortir. D’autres préfèrent découvrir le bistrot avant de regarder la carte.",
+     "elements": [
+      {
+       "titre": "Le repas",
+       "texte": "Commencez par les entrées ou allez directement aux plats. Gardez un peu de place pour les desserts.",
+       "photo": "table-dressee",
+       "action": {
+        "texte": "Parcourir la carte",
+        "lien": "carte.html"
+       }
+      },
+      {
+       "titre": "Le bistrot",
+       "texte": "Découvrez l’esprit des petites tables parisiennes et la place du quartier dans l’histoire de Chez Augustine.",
+       "photo": "comptoir-de-bistrot",
+       "action": {
+        "texte": "Lire notre histoire",
+        "lien": "notre-histoire.html"
+       }
+      }
+     ]
+    },
+    {
+     "type": "texte_photo",
+     "titre": "De Montmartre au sud de Paris",
+     "texte": "Vous passez la journée à Montmartre ? Depuis les Abbesses, la ligne 12 rejoint Montparnasse sans changement.\nDe l’autre côté de la Seine, le 14e s’étend jusqu’au parc Montsouris. C’est dans cet arrondissement que vous trouverez Chez Augustine.",
+     "photo": "rue-parisienne",
+     "action": {
+      "texte": "Découvrir le quartier",
+      "lien": "notre-histoire.html#quartier"
+     }
+    },
+    {
+     "type": "manifeste",
+     "titre": "Un petit bistrot parisien dans le 14e",
+     "biblio": [
+      "striped-pattern"
+     ]
+    },
+    {
+     "type": "lignes",
+     "titre": "À chacun sa façon de commander",
+     "elements": [
+      {
+       "titre": "Une entrée à partager ?",
+       "texte": "Regardez ensemble ce qui vous tente avant de choisir la suite du repas.",
+       "action": {
+        "texte": "Voir les entrées",
+        "lien": "carte.html#entrees"
+       }
+      },
+      {
+       "titre": "Plutôt plat et dessert ?",
+       "texte": "Pour ceux qui aiment choisir la dernière assiette avant la première.",
+       "action": {
+        "texte": "Voir les desserts",
+        "lien": "carte.html#desserts"
+       }
+      },
+      {
+       "titre": "Et dans les verres ?",
+       "texte": "Retrouvez les boissons à part, pour prendre le temps de choisir ce qui accompagnera votre repas.",
+       "action": {
+        "texte": "Voir les boissons",
+        "lien": "carte.html#boissons"
+       }
+      }
+     ]
+    },
+    {
+     "type": "questions",
+     "titre": "Avant de venir",
+     "elements": [
+      {
+       "question": "Comment demander une table pour plusieurs personnes ?",
+       "reponse": "Indiquez le nombre de convives, la date et l’heure souhaitées dans votre [demande de réservation](infos-reservation.html#reservation)."
+      },
+      {
+       "question": "Je dois éviter un ingrédient. Comment le signaler ?",
+       "reponse": "Précisez votre allergie ou votre contrainte alimentaire dans votre message. Vérifiez ensuite avec le bistrot quels plats vous conviennent."
+      },
+      {
+       "question": "Ma demande suffit-elle pour réserver ?",
+       "reponse": "Attendez la confirmation du bistrot avant de considérer votre table comme réservée."
+      }
+     ]
+    },
+    {
+     "type": "appel",
+     "titre": "À combien venez-vous ?",
+     "texte": "Une fois tout le monde d’accord sur la date, indiquez-nous à quelle heure vous aimeriez passer à table.",
+     "action": {
+      "texte": "Demander une table",
+      "lien": "infos-reservation.html#reservation"
+     }
+    }
+   ]
+  },
+  "infos-reservation.html": {
+   "file": "infos-reservation.html",
+   "titre": "Infos et réservation — Chez Augustine, Paris 14e",
+   "description": "Préparez votre visite chez Augustine, bistrot du 14e arrondissement de Paris, et demandez une table pour la date et l’heure de votre choix.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "Une table chez Augustine",
+     "texte": "Notre petit bistrot se trouve dans le 14e arrondissement de Paris."
+    },
+    {
+     "type": "formulaire",
+     "ancre": "reservation",
+     "titre": "Votre demande de réservation",
+     "texte": "Indiquez dans votre message la date, l’heure et le nombre de convives. Votre table sera réservée après confirmation du bistrot.",
+     "champs": [
+      "nom",
+      "email",
+      "telephone",
+      "message"
+     ],
+     "bouton": "Envoyer ma demande",
+     "contact": true
+    },
+    {
+     "type": "questions",
+     "titre": "Préparer votre repas",
+     "elements": [
+      {
+       "question": "Puis-je proposer plusieurs horaires ?",
+       "reponse": "Oui, indiquez votre heure préférée et les autres horaires qui vous conviendraient dans le même message."
+      },
+      {
+       "question": "Comment signaler une allergie alimentaire ?",
+       "reponse": "Précisez l’ingrédient concerné dans votre demande. Avant de commander, vérifiez avec le bistrot la composition des plats."
+      },
+      {
+       "question": "Puis-je consulter la carte avant de réserver ?",
+       "reponse": "Retrouvez les entrées, les plats, les desserts et les boissons sur [la carte](carte.html)."
+      },
+      {
+       "question": "Quand ma réservation est-elle confirmée ?",
+       "reponse": "L’envoi du formulaire constitue une demande. Attendez une réponse du bistrot qui confirme la date, l’heure et le nombre de places."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "photos": [
+  "images/salle-du-bistrot.svg (1280 x 853) : restaurant, cafe, interior, dining, table, chair, menu, bar, bistro, hospitality, empty, modern, wooden, black, seating, beverage, refrigerator, cozy, night, indoors [banque Pixabay : olkbp (Pixabay)]",
+  "images/comptoir-de-bistrot.svg (1280 x 974) : cafe, bistro, restaurant, facade, storefront, paris, france, french, outdoor-seating, terrace, menu-board, signage, red, awning, table, chair, palm, street, urban, hospitality [banque Pixabay : inkflo (Pixabay)]",
+  "images/table-dressee.svg (1280 x 865) : restaurant, wine, wineglass, candle, candlelight, dinner, dining, table, table-setting, romantic, intimate, bistro, bar, bottle, gourmet, glassware, place-setting, evening, ambience, indoors [banque Pixabay : Timbigger (Pixabay)]",
+  "images/rue-parisienne.svg (1280 x 853) : paris, montmartre, france, cobblestone, street, alley, lane, pavement, lamppost, bicycle, architecture, facade, historic, old-town, urban, neighborhood, overcast, cloudy, europe, travel [banque Pixabay : edmondlafoto (Pixabay)]"
+ ],
+ "articles": [],
+ "pieces": {},
+ "pages": {
+  "carte.html": "958c05c4439b99fa",
+  "notre-histoire.html": "0b19d6cf316ecfb8",
+  "index.html": "241c640618ea21bf",
+  "infos-reservation.html": "0d658854c1d22b02"
+ }
+}

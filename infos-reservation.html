@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Préparez votre visite chez Augustine, bistrot du 14e arrondissement de Paris, et demandez une table pour la date et l’heure de votre choix.">
+<title>Infos et réservation, Chez Augustine, Paris 14e</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">Chez Augustine</a>
+<nav aria-label="Principal"><ul class="menu">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="carte.html">La carte</a></li>
+<li><a href="notre-histoire.html">Notre histoire</a></li>
+<li><a href="infos-reservation.html" aria-current="page">Infos et réservation</a></li>
+</ul></nav>
+</div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Une table chez Augustine</h1><p class="lede">Notre petit bistrot se trouve dans le 14e arrondissement de Paris.</p></div></section>
+
+<section class="section" id="reservation"><div class="wrap duo-form"><div><h2>Votre demande de réservation</h2><p>Indiquez dans votre message la date, l’heure et le nombre de convives. Votre table sera réservée après confirmation du bistrot.</p></div>
+<form class="form" data-envoi="__API_URL__/api/contact">
+<div class="paire"><label>Nom<input type="text" name="name" autocomplete="name" required></label><label>E-mail<input type="email" name="email" autocomplete="email" required></label></div>
+<label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
+<label>Message<textarea name="message"></textarea></label>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Envoyer ma demande</button>
+</form>
+</div></section>
+
+<section class="section alt"><div class="wrap">
+<div class="section-head"><h2>Préparer votre repas</h2></div>
+<div class="questions"><details><summary>Puis-je proposer plusieurs horaires ?</summary><p>Oui, indiquez votre heure préférée et les autres horaires qui vous conviendraient dans le même message.</p></details><details><summary>Comment signaler une allergie alimentaire ?</summary><p>Précisez l’ingrédient concerné dans votre demande. Avant de commander, vérifiez avec le bistrot la composition des plats.</p></details><details><summary>Puis-je consulter la carte avant de réserver ?</summary><p>Retrouvez les entrées, les plats, les desserts et les boissons sur <a href="carte.html">la carte</a>.</p></details><details><summary>Quand ma réservation est-elle confirmée ?</summary><p>L’envoi du formulaire constitue une demande. Attendez une réponse du bistrot qui confirme la date, l’heure et le nombre de places.</p></details></div>
+</div></section>
+</main>
+<footer class="site-footer nuit"><div class="wrap">
+<p class="brand">Chez Augustine</p>
+<ul><li><a href="index.html">Accueil</a></li><li><a href="carte.html">La carte</a></li><li><a href="notre-histoire.html">Notre histoire</a></li><li><a href="infos-reservation.html">Infos et réservation</a></li></ul><ul><li><a href="https://pixabay.com">Photos : Pixabay</a></li></ul>
+</div></footer>
+</body>
+</html>

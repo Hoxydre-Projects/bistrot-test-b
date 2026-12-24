@@ -25,17 +25,27 @@
 <main>
 <section class="page-head"><div class="wrap"><h1>Une table chez Augustine</h1><p class="lede">Notre petit bistrot se trouve dans le 14e arrondissement de Paris.</p></div></section>
 
-<section class="section" id="reservation"><div class="wrap duo-form"><div><h2>Votre demande de réservation</h2><p>Indiquez dans votre message la date, l’heure et le nombre de convives. Votre table sera réservée après confirmation du bistrot.</p></div>
+<section class="section"><div class="wrap">
+<div class="section-head"><h2>Infos pratiques</h2></div>
+<ul class="rows">
+<li><h3>Adresse</h3><p>Paris 14e. Adresse exacte à confirmer par Chez Augustine.</p></li>
+<li><h3>Horaires</h3><p>Jours et heures d&#x27;ouverture à confirmer.</p></li>
+<li><h3>Téléphone</h3><p>Numéro à confirmer.</p></li>
+</ul>
+</div></section>
+
+<section class="section alt" id="reservation"><div class="wrap duo-form"><div><h2>Votre demande de réservation</h2><p>Votre table est réservée après confirmation du bistrot.</p></div>
 <form class="form" data-envoi="__API_URL__/api/contact">
 <div class="paire"><label>Nom<input type="text" name="name" autocomplete="name" required></label><label>E-mail<input type="email" name="email" autocomplete="email" required></label></div>
-<label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
+<div class="paire"><label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label><label>Date souhaitée<input type="date" name="date" required></label></div>
+<div class="paire"><label>Heure souhaitée<input type="text" name="heure_souhaitee" required></label><label>Nombre de convives<select name="nombre_de_convives" required><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 ou plus</option></select></label></div>
 <label>Message<textarea name="message"></textarea></label>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="btn" type="submit">Envoyer ma demande</button>
 </form>
 </div></section>
 
-<section class="section alt"><div class="wrap">
+<section class="section"><div class="wrap">
 <div class="section-head"><h2>Préparer votre repas</h2></div>
 <div class="questions"><details><summary>Puis-je proposer plusieurs horaires ?</summary><p>Oui, indiquez votre heure préférée et les autres horaires qui vous conviendraient dans le même message.</p></details><details><summary>Comment signaler une allergie alimentaire ?</summary><p>Précisez l’ingrédient concerné dans votre demande. Avant de commander, vérifiez avec le bistrot la composition des plats.</p></details><details><summary>Puis-je consulter la carte avant de réserver ?</summary><p>Retrouvez les entrées, les plats, les desserts et les boissons sur <a href="carte.html">la carte</a>.</p></details><details><summary>Quand ma réservation est-elle confirmée ?</summary><p>L’envoi du formulaire constitue une demande. Attendez une réponse du bistrot qui confirme la date, l’heure et le nombre de places.</p></details></div>
 </div></section>

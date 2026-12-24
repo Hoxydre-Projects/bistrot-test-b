@@ -42,98 +42,111 @@
   "carte.html": {
    "file": "carte.html",
    "titre": "La carte — Chez Augustine, Paris 14e",
-   "description": "Parcourez une carte de bistrot parisien, des entrées aux desserts, avec les boissons à part. Les propositions de cette maquette restent à confirmer.",
+   "description": "La carte de Chez Augustine, bistrot du 14e : entrées, plats, desserts et boissons. Carte à confirmer.",
    "sections": [
     {
      "type": "entete",
      "titre": "La carte",
      "texte": "Carte d’exemple pour la maquette. Les plats, les boissons et les tarifs restent à confirmer par Chez Augustine.",
      "biblio": [],
-     "piece": null
+     "piece": null,
+     "photo": "table-dressee"
     },
     {
-     "type": "lignes",
+     "type": "tableau",
      "ancre": "entrees",
      "titre": "Pour commencer",
-     "texte": "Exemples d’entrées",
-     "elements": [
-      {
-       "titre": "Poireaux vinaigrette",
-       "texte": "Moutarde à l’ancienne, œuf dur et persil."
-      },
-      {
-       "titre": "Terrine de campagne",
-       "texte": "Cornichons et pain grillé."
-      },
-      {
-       "titre": "Œufs mayonnaise",
-       "texte": "Mayonnaise à la moutarde de Dijon et ciboulette."
-      }
+     "colonnes": [
+      "Plat",
+      "Avec"
+     ],
+     "lignes": [
+      [
+       "Poireaux vinaigrette",
+       "Moutarde à l’ancienne, œuf dur et persil."
+      ],
+      [
+       "Terrine de campagne",
+       "Cornichons et pain grillé."
+      ],
+      [
+       "Œufs mayonnaise",
+       "Mayonnaise à la moutarde de Dijon et ciboulette."
+      ]
      ]
     },
     {
-     "type": "lignes",
+     "type": "tableau",
      "ancre": "plats",
      "titre": "Les plats",
-     "texte": "Exemples de plats de bistrot",
      "effet": "fluide",
-     "elements": [
-      {
-       "titre": "Bavette à l’échalote",
-       "texte": "Jus de cuisson et pommes de terre sautées."
-      },
-      {
-       "titre": "Lieu jaune rôti",
-       "texte": "Fondue de poireaux et beurre citronné."
-      },
-      {
-       "titre": "Blanquette de veau",
-       "texte": "Carottes, champignons et riz pilaf."
-      },
-      {
-       "titre": "Lentilles aux légumes rôtis",
-       "texte": "Œuf mollet, échalotes et vinaigrette aux herbes."
-      }
+     "colonnes": [
+      "Plat",
+      "Avec"
+     ],
+     "lignes": [
+      [
+       "Bavette à l’échalote",
+       "Jus de cuisson et pommes de terre sautées."
+      ],
+      [
+       "Lieu jaune rôti",
+       "Fondue de poireaux et beurre citronné."
+      ],
+      [
+       "Blanquette de veau",
+       "Carottes, champignons et riz pilaf."
+      ],
+      [
+       "Lentilles aux légumes rôtis",
+       "Œuf mollet, échalotes et vinaigrette aux herbes."
+      ]
      ]
     },
     {
-     "type": "lignes",
+     "type": "tableau",
      "ancre": "desserts",
      "titre": "Pour finir",
-     "texte": "Exemples de desserts",
-     "elements": [
-      {
-       "titre": "Crème caramel",
-       "texte": "Caramel blond et vanille."
-      },
-      {
-       "titre": "Mousse au chocolat",
-       "texte": "Chocolat noir et pointe de fleur de sel."
-      },
-      {
-       "titre": "Tarte aux pommes",
-       "texte": "Pâte fine et crème fraîche."
-      }
+     "colonnes": [
+      "Plat",
+      "Avec"
+     ],
+     "lignes": [
+      [
+       "Crème caramel",
+       "Caramel blond et vanille."
+      ],
+      [
+       "Mousse au chocolat",
+       "Chocolat noir et pointe de fleur de sel."
+      ],
+      [
+       "Tarte aux pommes",
+       "Pâte fine et crème fraîche."
+      ]
      ]
     },
     {
-     "type": "lignes",
+     "type": "tableau",
      "ancre": "boissons",
      "titre": "À boire",
-     "texte": "Exemples de boissons",
-     "elements": [
-      {
-       "titre": "Les vins",
-       "texte": "Rouge, blanc ou rosé, au verre ou à la bouteille."
-      },
-      {
-       "titre": "Sans alcool",
-       "texte": "Jus de pomme, limonade et eaux minérales."
-      },
-      {
-       "titre": "Après le repas",
-       "texte": "Café, thé ou infusion."
-      }
+     "colonnes": [
+      "Boisson",
+      "Choix"
+     ],
+     "lignes": [
+      [
+       "Les vins",
+       "Rouge, blanc ou rosé, au verre ou à la bouteille."
+      ],
+      [
+       "Sans alcool",
+       "Jus de pomme, limonade et eaux minérales."
+      ],
+      [
+       "Après le repas",
+       "Café, thé ou infusion."
+      ]
      ]
     },
     {
@@ -156,7 +169,7 @@
      "type": "entete",
      "titre": "Notre histoire",
      "texte": "Chez Augustine, le premier chapitre se passe dans le 14e arrondissement de Paris.",
-     "photo": "comptoir-de-bistrot"
+     "photo": "chaises-bistrot"
     },
     {
      "type": "chapitres",
@@ -164,23 +177,30 @@
       {
        "ancre": "quartier",
        "titre": "Une table de quartier",
-       "texte": "Il y a les restaurants pour lesquels on traverse Paris. Et puis il y a ceux auxquels on pense en rentrant chez soi.\nChez Augustine est un petit bistrot du 14e. C’est à cette échelle, celle du quartier, que l’on aime raconter notre histoire.",
+       "texte": "Chez Augustine est un petit bistrot du 14e arrondissement de Paris. L'histoire détaillée de la maison reste à confirmer par Chez Augustine.",
        "photo": "salle-du-bistrot"
       },
       {
        "ancre": "couvert",
        "titre": "Avant la première assiette",
-       "texte": "Poser un verre. Déplier la serviette. Rapprocher une chaise pour faire de la place.\nCes gestes ordinaires donnent le ton d’un repas de bistrot. Ils disent déjà quelque chose de la façon dont on reçoit.",
+       "texte": "On déplie une serviette, on pose un verre et on rapproche une chaise pour faire de la place. Ces gestes donnent le ton d’un repas de bistrot.",
        "photo": "table-dressee"
       }
      ]
     },
     {
-     "type": "manifeste",
-     "titre": "Chez Augustine",
-     "texte": "Un petit bistrot parisien dans le 14e.",
-     "biblio": [],
-     "piece": null
+     "type": "lignes",
+     "titre": "Préparer votre visite",
+     "elements": [
+      {
+       "titre": "Retrouver le bistrot",
+       "texte": "L’adresse exacte et les horaires restent à confirmer. Consultez les informations pratiques avant de prévoir votre déplacement dans le quartier.",
+       "action": {
+        "texte": "Voir les infos",
+        "lien": "infos-reservation.html"
+       }
+      }
+     ]
     },
     {
      "type": "appel",
@@ -216,7 +236,7 @@
      "photos": [
       {
        "photo": "salle-du-bistrot",
-       "nom": "L’esprit bistrot",
+       "nom": "Notre carte",
        "lien": "carte.html"
       }
      ]
@@ -238,7 +258,7 @@
       {
        "titre": "Le bistrot",
        "texte": "Découvrez l’esprit des petites tables parisiennes et la place du quartier dans l’histoire de Chez Augustine.",
-       "photo": "comptoir-de-bistrot",
+       "photo": "comptoir-bois",
        "action": {
         "texte": "Lire notre histoire",
         "lien": "notre-histoire.html"
@@ -248,65 +268,53 @@
     },
     {
      "type": "texte_photo",
-     "titre": "De Montmartre au sud de Paris",
-     "texte": "Vous passez la journée à Montmartre ? Depuis les Abbesses, la ligne 12 rejoint Montparnasse sans changement.\nDe l’autre côté de la Seine, le 14e s’étend jusqu’au parc Montsouris. C’est dans cet arrondissement que vous trouverez Chez Augustine.",
-     "photo": "rue-parisienne",
+     "titre": "Avant la première assiette",
+     "texte": "Une serviette dépliée, les couverts posés de chaque côté de l’assiette, un verre à portée de main. Le repas commence aussi par ces petits gestes.\nÀ deux ou à plusieurs, on rapproche les chaises et on prend le temps de choisir ensemble.",
+     "photo": "detail-couvert",
      "action": {
-      "texte": "Découvrir le quartier",
-      "lien": "notre-histoire.html#quartier"
+      "texte": "Découvrir la table",
+      "lien": "notre-histoire.html#couvert"
      }
     },
     {
-     "type": "manifeste",
-     "titre": "Un petit bistrot parisien dans le 14e",
-     "biblio": [],
-     "piece": null
-    },
-    {
      "type": "lignes",
-     "titre": "À chacun sa façon de commander",
+     "titre": "Venir chez Augustine",
      "elements": [
       {
-       "titre": "Une entrée à partager ?",
-       "texte": "Regardez ensemble ce qui vous tente avant de choisir la suite du repas.",
+       "titre": "Dans le 14e",
+       "texte": "Adresse et horaires à confirmer.",
        "action": {
-        "texte": "Voir les entrées",
-        "lien": "carte.html#entrees"
-       }
-      },
-      {
-       "titre": "Plutôt plat et dessert ?",
-       "texte": "Pour ceux qui aiment choisir la dernière assiette avant la première.",
-       "action": {
-        "texte": "Voir les desserts",
-        "lien": "carte.html#desserts"
-       }
-      },
-      {
-       "titre": "Et dans les verres ?",
-       "texte": "Retrouvez les boissons à part, pour prendre le temps de choisir ce qui accompagnera votre repas.",
-       "action": {
-        "texte": "Voir les boissons",
-        "lien": "carte.html#boissons"
+        "texte": "Voir les infos",
+        "lien": "infos-reservation.html"
        }
       }
      ]
     },
     {
-     "type": "questions",
-     "titre": "Avant de venir",
+     "type": "lignes",
+     "titre": "Choisir son repas",
      "elements": [
       {
-       "question": "Comment demander une table pour plusieurs personnes ?",
-       "reponse": "Indiquez le nombre de convives, la date et l’heure souhaitées dans votre [demande de réservation](infos-reservation.html#reservation)."
-      },
+       "titre": "Les plats et leurs accompagnements",
+       "texte": "La carte présente chaque plat avec ce qui l’accompagne. Vous pouvez ainsi comparer les propositions sans passer d’une rubrique à l’autre.",
+       "action": {
+        "texte": "Comparer les plats",
+        "lien": "carte.html#plats"
+       }
+      }
+     ]
+    },
+    {
+     "type": "lignes",
+     "titre": "Avant de vous déplacer",
+     "elements": [
       {
-       "question": "Je dois éviter un ingrédient. Comment le signaler ?",
-       "reponse": "Précisez votre allergie ou votre contrainte alimentaire dans votre message. Vérifiez ensuite avec le bistrot quels plats vous conviennent."
-      },
-      {
-       "question": "Ma demande suffit-elle pour réserver ?",
-       "reponse": "Attendez la confirmation du bistrot avant de considérer votre table comme réservée."
+       "titre": "Une carte à confirmer",
+       "texte": "Les plats et les boissons présentés sont des exemples. Si vous venez pour un plat en particulier, demandez au bistrot de confirmer sa disponibilité et son prix.",
+       "action": {
+        "texte": "Poser une question",
+        "lien": "infos-reservation.html#reservation"
+       }
       }
      ]
     },
@@ -332,14 +340,54 @@
      "texte": "Notre petit bistrot se trouve dans le 14e arrondissement de Paris."
     },
     {
+     "type": "lignes",
+     "titre": "Infos pratiques",
+     "elements": [
+      {
+       "titre": "Adresse",
+       "texte": "Paris 14e. Adresse exacte à confirmer par Chez Augustine."
+      },
+      {
+       "titre": "Horaires",
+       "texte": "Jours et heures d'ouverture à confirmer."
+      },
+      {
+       "titre": "Téléphone",
+       "texte": "Numéro à confirmer."
+      }
+     ]
+    },
+    {
      "type": "formulaire",
      "ancre": "reservation",
      "titre": "Votre demande de réservation",
-     "texte": "Indiquez dans votre message la date, l’heure et le nombre de convives. Votre table sera réservée après confirmation du bistrot.",
+     "texte": "Votre table est réservée après confirmation du bistrot.",
      "champs": [
       "nom",
       "email",
       "telephone",
+      {
+       "nom": "Date souhaitée",
+       "requis": true
+      },
+      {
+       "nom": "Heure souhaitée",
+       "requis": true
+      },
+      {
+       "nom": "Nombre de convives",
+       "type": "choix",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 ou plus"
+       ],
+       "requis": true
+      },
       "message"
      ],
      "bouton": "Envoyer ma demande",
@@ -374,14 +422,17 @@
   "images/salle-du-bistrot.svg (1280 x 853) : restaurant, cafe, interior, dining, table, chair, menu, bar, bistro, hospitality, empty, modern, wooden, black, seating, beverage, refrigerator, cozy, night, indoors [banque Pixabay : olkbp (Pixabay)]",
   "images/comptoir-de-bistrot.svg (1280 x 974) : cafe, bistro, restaurant, facade, storefront, paris, france, french, outdoor-seating, terrace, menu-board, signage, red, awning, table, chair, palm, street, urban, hospitality [banque Pixabay : inkflo (Pixabay)]",
   "images/table-dressee.svg (1280 x 865) : restaurant, wine, wineglass, candle, candlelight, dinner, dining, table, table-setting, romantic, intimate, bistro, bar, bottle, gourmet, glassware, place-setting, evening, ambience, indoors [banque Pixabay : Timbigger (Pixabay)]",
-  "images/rue-parisienne.svg (1280 x 853) : paris, montmartre, france, cobblestone, street, alley, lane, pavement, lamppost, bicycle, architecture, facade, historic, old-town, urban, neighborhood, overcast, cloudy, europe, travel [banque Pixabay : edmondlafoto (Pixabay)]"
+  "images/rue-parisienne.svg (1280 x 853) : paris, montmartre, france, cobblestone, street, alley, lane, pavement, lamppost, bicycle, architecture, facade, historic, old-town, urban, neighborhood, overcast, cloudy, europe, travel [banque Pixabay : edmondlafoto (Pixabay)]",
+  "images/comptoir-bois.svg (1280 x 853) : restaurant, interior, bar, lounge, dining, chair, table, wooden-floor, checkerboard, brick-wall, industrial, architecture, hospitality, cafe, seating, indoor, decor, design, modern, cozy [banque Pixabay : Pexels (Pixabay)]",
+  "images/detail-couvert.svg (1280 x 720) : napkin, napkin-ring, place-setting, table-setting, white, plate, cutlery, fork, knife, elegant, formal, dining, decoration, linen, flower, floral, restaurant, wedding, celebration, closeup [banque Pixabay : RitaE (Pixabay)]",
+  "images/chaises-bistrot.svg (1280 x 853) : restaurant, cafe, interior, dining, table, chair, menu, bar, bistro, hospitality, empty, modern, wooden, black, seating, beverage, refrigerator, cozy, night, indoors [banque Pixabay : olkbp (Pixabay)]"
  ],
  "articles": [],
  "pieces": {},
  "pages": {
-  "carte.html": "275126857ea5aa7d",
-  "notre-histoire.html": "012f32aff90cc724",
-  "index.html": "01861b5b92181681",
-  "infos-reservation.html": "0d658854c1d22b02"
+  "carte.html": "c3297fa1d687ab87",
+  "notre-histoire.html": "bf3767b315299646",
+  "index.html": "36d1800b02097804",
+  "infos-reservation.html": "d59c5e2542cd033e"
  }
 }

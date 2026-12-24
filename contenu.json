@@ -57,21 +57,17 @@
      "ancre": "entrees",
      "titre": "Pour commencer",
      "colonnes": [
-      "Plat",
-      "Avec"
+      "Plat et accompagnement"
      ],
      "lignes": [
       [
-       "Poireaux vinaigrette",
-       "Moutarde à l’ancienne, œuf dur et persil."
+       "**Poireaux vinaigrette**\nMoutarde à l’ancienne, œuf dur et persil."
       ],
       [
-       "Terrine de campagne",
-       "Cornichons et pain grillé."
+       "**Terrine de campagne**\nCornichons et pain grillé."
       ],
       [
-       "Œufs mayonnaise",
-       "Mayonnaise à la moutarde de Dijon et ciboulette."
+       "**Œufs mayonnaise**\nMayonnaise à la moutarde de Dijon et ciboulette."
       ]
      ]
     },
@@ -81,25 +77,20 @@
      "titre": "Les plats",
      "effet": "fluide",
      "colonnes": [
-      "Plat",
-      "Avec"
+      "Plat et accompagnement"
      ],
      "lignes": [
       [
-       "Bavette à l’échalote",
-       "Jus de cuisson et pommes de terre sautées."
+       "**Bavette à l’échalote**\nJus de cuisson et pommes de terre sautées."
       ],
       [
-       "Lieu jaune rôti",
-       "Fondue de poireaux et beurre citronné."
+       "**Lieu jaune rôti**\nFondue de poireaux et beurre citronné."
       ],
       [
-       "Blanquette de veau",
-       "Carottes, champignons et riz pilaf."
+       "**Blanquette de veau**\nCarottes, champignons et riz pilaf."
       ],
       [
-       "Lentilles aux légumes rôtis",
-       "Œuf mollet, échalotes et vinaigrette aux herbes."
+       "**Lentilles aux légumes rôtis**\nŒuf mollet, échalotes et vinaigrette aux herbes."
       ]
      ]
     },
@@ -108,21 +99,17 @@
      "ancre": "desserts",
      "titre": "Pour finir",
      "colonnes": [
-      "Plat",
-      "Avec"
+      "Plat et accompagnement"
      ],
      "lignes": [
       [
-       "Crème caramel",
-       "Caramel blond et vanille."
+       "**Crème caramel**\nCaramel blond et vanille."
       ],
       [
-       "Mousse au chocolat",
-       "Chocolat noir et pointe de fleur de sel."
+       "**Mousse au chocolat**\nChocolat noir et pointe de fleur de sel."
       ],
       [
-       "Tarte aux pommes",
-       "Pâte fine et crème fraîche."
+       "**Tarte aux pommes**\nPâte fine et crème fraîche."
       ]
      ]
     },
@@ -131,21 +118,17 @@
      "ancre": "boissons",
      "titre": "À boire",
      "colonnes": [
-      "Boisson",
-      "Choix"
+      "Boisson et choix"
      ],
      "lignes": [
       [
-       "Les vins",
-       "Rouge, blanc ou rosé, au verre ou à la bouteille."
+       "**Les vins**\nRouge, blanc ou rosé, au verre ou à la bouteille."
       ],
       [
-       "Sans alcool",
-       "Jus de pomme, limonade et eaux minérales."
+       "**Sans alcool**\nJus de pomme, limonade et eaux minérales."
       ],
       [
-       "Après le repas",
-       "Café, thé ou infusion."
+       "**Après le repas**\nCafé, thé ou infusion."
       ]
      ]
     },
@@ -169,7 +152,7 @@
      "type": "entete",
      "titre": "Notre histoire",
      "texte": "Chez Augustine, le premier chapitre se passe dans le 14e arrondissement de Paris.",
-     "photo": "chaises-bistrot"
+     "photo": "terrasse-de-quartier"
     },
     {
      "type": "chapitres",
@@ -425,14 +408,15 @@
   "images/rue-parisienne.svg (1280 x 853) : paris, montmartre, france, cobblestone, street, alley, lane, pavement, lamppost, bicycle, architecture, facade, historic, old-town, urban, neighborhood, overcast, cloudy, europe, travel [banque Pixabay : edmondlafoto (Pixabay)]",
   "images/comptoir-bois.svg (1280 x 853) : restaurant, interior, bar, lounge, dining, chair, table, wooden-floor, checkerboard, brick-wall, industrial, architecture, hospitality, cafe, seating, indoor, decor, design, modern, cozy [banque Pixabay : Pexels (Pixabay)]",
   "images/detail-couvert.svg (1280 x 720) : napkin, napkin-ring, place-setting, table-setting, white, plate, cutlery, fork, knife, elegant, formal, dining, decoration, linen, flower, floral, restaurant, wedding, celebration, closeup [banque Pixabay : RitaE (Pixabay)]",
-  "images/chaises-bistrot.svg (1280 x 853) : restaurant, cafe, interior, dining, table, chair, menu, bar, bistro, hospitality, empty, modern, wooden, black, seating, beverage, refrigerator, cozy, night, indoors [banque Pixabay : olkbp (Pixabay)]"
+  "images/chaises-bistrot.svg (1280 x 853) : restaurant, cafe, interior, dining, table, chair, menu, bar, bistro, hospitality, empty, modern, wooden, black, seating, beverage, refrigerator, cozy, night, indoors [banque Pixabay : olkbp (Pixabay)]",
+  "images/terrasse-de-quartier.svg (1280 x 974) : cafe, bistro, restaurant, facade, storefront, paris, france, french, outdoor-seating, terrace, menu-board, signage, red, awning, table, chair, palm, street, urban, hospitality [banque Pixabay : inkflo (Pixabay)]"
  ],
  "articles": [],
  "pieces": {},
  "pages": {
-  "carte.html": "c3297fa1d687ab87",
-  "notre-histoire.html": "bf3767b315299646",
-  "index.html": "36d1800b02097804",
+  "carte.html": "02eec9ba6ee4acd6",
+  "notre-histoire.html": "2af3cd1ffd0e1022",
+  "index.html": "839137960a333b3f",
   "infos-reservation.html": "d59c5e2542cd033e"
  }
 }

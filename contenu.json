@@ -53,83 +53,83 @@
      "photo": "table-dressee"
     },
     {
-     "type": "tableau",
+     "type": "lignes",
      "ancre": "entrees",
      "titre": "Pour commencer",
-     "colonnes": [
-      "Plat et accompagnement"
-     ],
-     "lignes": [
-      [
-       "**Poireaux vinaigrette**\nMoutarde à l’ancienne, œuf dur et persil."
-      ],
-      [
-       "**Terrine de campagne**\nCornichons et pain grillé."
-      ],
-      [
-       "**Œufs mayonnaise**\nMayonnaise à la moutarde de Dijon et ciboulette."
-      ]
+     "elements": [
+      {
+       "titre": "Poireaux vinaigrette",
+       "texte": "Moutarde à l’ancienne, œuf dur et persil."
+      },
+      {
+       "titre": "Terrine de campagne",
+       "texte": "Cornichons et pain grillé."
+      },
+      {
+       "titre": "Œufs mayonnaise",
+       "texte": "Mayonnaise à la moutarde de Dijon et ciboulette."
+      }
      ]
     },
     {
-     "type": "tableau",
+     "type": "lignes",
      "ancre": "plats",
      "titre": "Les plats",
-     "effet": "fluide",
-     "colonnes": [
-      "Plat et accompagnement"
-     ],
-     "lignes": [
-      [
-       "**Bavette à l’échalote**\nJus de cuisson et pommes de terre sautées."
-      ],
-      [
-       "**Lieu jaune rôti**\nFondue de poireaux et beurre citronné."
-      ],
-      [
-       "**Blanquette de veau**\nCarottes, champignons et riz pilaf."
-      ],
-      [
-       "**Lentilles aux légumes rôtis**\nŒuf mollet, échalotes et vinaigrette aux herbes."
-      ]
+     "elements": [
+      {
+       "titre": "Bavette à l’échalote",
+       "texte": "Jus de cuisson et pommes de terre sautées."
+      },
+      {
+       "titre": "Lieu jaune rôti",
+       "texte": "Fondue de poireaux et beurre citronné."
+      },
+      {
+       "titre": "Blanquette de veau",
+       "texte": "Carottes, champignons et riz pilaf."
+      },
+      {
+       "titre": "Lentilles aux légumes rôtis",
+       "texte": "Œuf mollet, échalotes et vinaigrette aux herbes."
+      }
      ]
     },
     {
-     "type": "tableau",
+     "type": "lignes",
      "ancre": "desserts",
      "titre": "Pour finir",
-     "colonnes": [
-      "Plat et accompagnement"
-     ],
-     "lignes": [
-      [
-       "**Crème caramel**\nCaramel blond et vanille."
-      ],
-      [
-       "**Mousse au chocolat**\nChocolat noir et pointe de fleur de sel."
-      ],
-      [
-       "**Tarte aux pommes**\nPâte fine et crème fraîche."
-      ]
+     "elements": [
+      {
+       "titre": "Crème caramel",
+       "texte": "Caramel blond et vanille."
+      },
+      {
+       "titre": "Mousse au chocolat",
+       "texte": "Chocolat noir et pointe de fleur de sel."
+      },
+      {
+       "titre": "Tarte aux pommes",
+       "texte": "Pâte fine et crème fraîche."
+      }
      ]
     },
     {
-     "type": "tableau",
+     "type": "lignes",
      "ancre": "boissons",
      "titre": "À boire",
-     "colonnes": [
-      "Boisson et choix"
-     ],
-     "lignes": [
-      [
-       "**Les vins**\nRouge, blanc ou rosé, au verre ou à la bouteille."
-      ],
-      [
-       "**Sans alcool**\nJus de pomme, limonade et eaux minérales."
-      ],
-      [
-       "**Après le repas**\nCafé, thé ou infusion."
-      ]
+     "elements": [
+      {
+       "titre": "Les vins",
+       "texte": "Rouge, blanc ou rosé, au verre ou à la bouteille."
+      },
+      {
+       "titre": "Sans alcool",
+       "texte": "Jus de pomme, limonade et eaux minérales."
+      },
+      {
+       "titre": "Après le repas",
+       "texte": "Café, thé ou infusion."
+      }
      ]
     },
     {
@@ -152,7 +152,7 @@
      "type": "entete",
      "titre": "Notre histoire",
      "texte": "Chez Augustine, le premier chapitre se passe dans le 14e arrondissement de Paris.",
-     "photo": "terrasse-de-quartier"
+     "photo": "banquette-bistrot"
     },
     {
      "type": "chapitres",
@@ -409,14 +409,15 @@
   "images/comptoir-bois.svg (1280 x 853) : restaurant, interior, bar, lounge, dining, chair, table, wooden-floor, checkerboard, brick-wall, industrial, architecture, hospitality, cafe, seating, indoor, decor, design, modern, cozy [banque Pixabay : Pexels (Pixabay)]",
   "images/detail-couvert.svg (1280 x 720) : napkin, napkin-ring, place-setting, table-setting, white, plate, cutlery, fork, knife, elegant, formal, dining, decoration, linen, flower, floral, restaurant, wedding, celebration, closeup [banque Pixabay : RitaE (Pixabay)]",
   "images/chaises-bistrot.svg (1280 x 853) : restaurant, cafe, interior, dining, table, chair, menu, bar, bistro, hospitality, empty, modern, wooden, black, seating, beverage, refrigerator, cozy, night, indoors [banque Pixabay : olkbp (Pixabay)]",
-  "images/terrasse-de-quartier.svg (1280 x 974) : cafe, bistro, restaurant, facade, storefront, paris, france, french, outdoor-seating, terrace, menu-board, signage, red, awning, table, chair, palm, street, urban, hospitality [banque Pixabay : inkflo (Pixabay)]"
+  "images/terrasse-de-quartier.svg (1280 x 974) : cafe, bistro, restaurant, facade, storefront, paris, france, french, outdoor-seating, terrace, menu-board, signage, red, awning, table, chair, palm, street, urban, hospitality [banque Pixabay : inkflo (Pixabay)]",
+  "images/banquette-bistrot.svg (1280 x 850) : interior, living-room, home, modern, contemporary, furniture, hardwood-floor, wood-floor, french-door, doorway, step, wall-paneling, framed-art, sofa, armchair, coffee-table, rug, bright, domestic, re [banque Pixabay : midascode (Pixabay)]"
  ],
  "articles": [],
  "pieces": {},
  "pages": {
-  "carte.html": "02eec9ba6ee4acd6",
-  "notre-histoire.html": "2af3cd1ffd0e1022",
-  "index.html": "839137960a333b3f",
+  "carte.html": "dce15ad9763873af",
+  "notre-histoire.html": "1b9299653876a508",
+  "index.html": "36d1800b02097804",
   "infos-reservation.html": "d59c5e2542cd033e"
  }
 }

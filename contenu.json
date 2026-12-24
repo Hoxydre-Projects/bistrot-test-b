@@ -49,11 +49,7 @@
      "titre": "La carte",
      "texte": "Carte d’exemple pour la maquette. Les plats, les boissons et les tarifs restent à confirmer par Chez Augustine.",
      "biblio": [],
-     "piece": {
-      "place": "fond",
-      "code": "import React from 'react';\nexport default function Piece({x}) {\n  return React.createElement('div', {'aria-hidden':true,style:{position:'absolute',inset:0,pointerEvents:'none',background:`radial-gradient(ellipse at 20% 90%, ${x.accent}, transparent 68%), radial-gradient(ellipse at 95% 10%, ${x.encre}, transparent 62%)`,opacity:0.09}});\n}",
-      "css": ""
-     }
+     "piece": null
     },
     {
      "type": "lignes",
@@ -184,11 +180,7 @@
      "titre": "Chez Augustine",
      "texte": "Un petit bistrot parisien dans le 14e.",
      "biblio": [],
-     "piece": {
-      "place": "bloc",
-      "code": "import React from 'react';\nexport default function Piece({x}) {\n  const h = React.createElement;\n  return h('section',{className:'augustine-histoire',style:{color:x.encre,backgroundColor:x.base}},h('h2',null,x.titre),...(x.textes||[]).map((texte,i)=>h('p',{key:i},texte)));\n}",
-      "css": ".augustine-histoire{padding:clamp(5rem,12vw,11rem) 6vw;text-align:center;perspective:900px}.augustine-histoire h2{font-family:inherit;font-size:clamp(2.8rem,9vw,9rem);line-height:1.05;margin:0;transform-origin:center bottom}.augustine-histoire p{font-size:clamp(1rem,1.6vw,1.35rem);margin:1.5rem auto 0;max-width:38rem}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.augustine-histoire h2{animation:augustine-deplie linear both;animation-timeline:view();animation-range:entry 0% entry 95%}}}@keyframes augustine-deplie{from{transform:rotateX(-28deg);opacity:.45}to{transform:rotateX(0);opacity:1}}"
-     }
+     "piece": null
     },
     {
      "type": "appel",
@@ -268,11 +260,7 @@
      "type": "manifeste",
      "titre": "Un petit bistrot parisien dans le 14e",
      "biblio": [],
-     "piece": {
-      "place": "fond",
-      "code": "import React from 'react';\nexport default function Piece({x}) {\n  return React.createElement('div', {'aria-hidden':true, style:{position:'absolute',inset:0,pointerEvents:'none',background:`repeating-linear-gradient(90deg, transparent 0 42px, ${x.accent} 42px 84px)`,opacity:0.055}});\n}",
-      "css": ""
-     }
+     "piece": null
     },
     {
      "type": "lignes",
@@ -389,15 +377,11 @@
   "images/rue-parisienne.svg (1280 x 853) : paris, montmartre, france, cobblestone, street, alley, lane, pavement, lamppost, bicycle, architecture, facade, historic, old-town, urban, neighborhood, overcast, cloudy, europe, travel [banque Pixabay : edmondlafoto (Pixabay)]"
  ],
  "articles": [],
- "pieces": {
-  "sur-mesure-07fe6ea21e": "d572ab146f1df29e",
-  "sur-mesure-ea885d822a": "464a5aec6043985d",
-  "sur-mesure-e052c14506": "87fcdf0373f3537b"
- },
+ "pieces": {},
  "pages": {
-  "carte.html": "26a70acc3f87be18",
-  "notre-histoire.html": "36c5d9dc92c3dd9d",
-  "index.html": "d314075aaad411e8",
+  "carte.html": "275126857ea5aa7d",
+  "notre-histoire.html": "012f32aff90cc724",
+  "index.html": "01861b5b92181681",
   "infos-reservation.html": "0d658854c1d22b02"
  }
 }

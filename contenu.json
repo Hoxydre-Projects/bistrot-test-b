@@ -152,7 +152,7 @@
      "type": "entete",
      "titre": "Notre histoire",
      "texte": "Chez Augustine, le premier chapitre se passe dans le 14e arrondissement de Paris.",
-     "photo": "banquette-bistrot"
+     "photo": "salle-tables-bistrot"
     },
     {
      "type": "chapitres",
@@ -410,13 +410,14 @@
   "images/detail-couvert.svg (1280 x 720) : napkin, napkin-ring, place-setting, table-setting, white, plate, cutlery, fork, knife, elegant, formal, dining, decoration, linen, flower, floral, restaurant, wedding, celebration, closeup [banque Pixabay : RitaE (Pixabay)]",
   "images/chaises-bistrot.svg (1280 x 853) : restaurant, cafe, interior, dining, table, chair, menu, bar, bistro, hospitality, empty, modern, wooden, black, seating, beverage, refrigerator, cozy, night, indoors [banque Pixabay : olkbp (Pixabay)]",
   "images/terrasse-de-quartier.svg (1280 x 974) : cafe, bistro, restaurant, facade, storefront, paris, france, french, outdoor-seating, terrace, menu-board, signage, red, awning, table, chair, palm, street, urban, hospitality [banque Pixabay : inkflo (Pixabay)]",
-  "images/banquette-bistrot.svg (1280 x 850) : interior, living-room, home, modern, contemporary, furniture, hardwood-floor, wood-floor, french-door, doorway, step, wall-paneling, framed-art, sofa, armchair, coffee-table, rug, bright, domestic, re [banque Pixabay : midascode (Pixabay)]"
+  "images/banquette-bistrot.svg (1280 x 850) : interior, living-room, home, modern, contemporary, furniture, hardwood-floor, wood-floor, french-door, doorway, step, wall-paneling, framed-art, sofa, armchair, coffee-table, rug, bright, domestic, re [banque Pixabay : midascode (Pixabay)]",
+  "images/salle-tables-bistrot.svg (1280 x 850) : bistro, cafe, restaurant, tables, outdoor dining, sidewalk, outside, europe, french, dining, paris, pizza, chairs, table cloth, glasses, patio, bistro, bistro, outdoor dining, outdoor dining, pizza, p [banque Pixabay : ClickerHappy (Pixabay)]"
  ],
  "articles": [],
  "pieces": {},
  "pages": {
   "carte.html": "dce15ad9763873af",
-  "notre-histoire.html": "1b9299653876a508",
+  "notre-histoire.html": "79e1cedb85b6c1d2",
   "index.html": "36d1800b02097804",
   "infos-reservation.html": "d59c5e2542cd033e"
  }
